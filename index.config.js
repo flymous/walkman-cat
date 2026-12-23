@@ -1,2 +1,2 @@
-// Walkman · 0.2.1 · keep personal settings outside the public repository
-module.exports={walkman:{m3u:''}};
+// Walkman · 0.3.0 · keep personal settings outside the public repository
+module.exports={walkman:{subscription:'https://9280.kstore.vip/cat/index.js.md5'}};
